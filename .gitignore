@@ -1,0 +1,18 @@
+# Go
+backend/bin/
+backend/vendor/
+*.exe
+*.test
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# Tools
+.tools/
+
+# OS
+.DS_Store
+*.log
